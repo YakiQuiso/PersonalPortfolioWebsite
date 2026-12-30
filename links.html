@@ -256,15 +256,6 @@
                 <p id="text" hidden>yakisoquiso@gmail.com</p>
               </button>
               <p id="message"></p>
-
-              <script>
-                async function copyText() {
-                  const text = document.getElementById("text").innerText;
-                  await navigator.clipboard.writeText(text);
-                  document.getElementById("message").innerText =
-                    "Copied!\nSend me a message";
-                }
-              </script>
             </a>
           </div>
         </div>
@@ -291,6 +282,6 @@
         }, 1000);
       };
     </script>
-    <script src="app.js"></script>
+    <script src="links.js"></script>
   </body>
 </html>
