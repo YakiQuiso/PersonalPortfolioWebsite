@@ -17,8 +17,24 @@ body {
   border: 0.1rem solid hsl(192, 48%, 82%);
 }
 
-.portfolio-button {
+.portfolio-link {
   background-color: hsl(225, 51%, 35%);
   border: 0.2rem solid hsl(207, 45%, 67%);
-  margin: 5rem 0rem;
+  width: 55rem;
+  height: 55rem;
+  margin: 2rem;
+}
+
+.portfolio-img {
+  width: 50rem;
+  height: 50rem;
+}
+
+.portfolio-link:hover {
+  transform: scale(1.02);
+  background-color: hsl(209, 40%, 51%);
+}
+
+#message {
+  font-size: 8rem;
 }

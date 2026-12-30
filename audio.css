@@ -28,6 +28,11 @@ body {
   background-clip: content-box;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  display: flex;
+  align-items: center;
+  line-height: normal;
+  justify-content: center;
+  height: 30rem;
 }
 
 .portfolio-description {

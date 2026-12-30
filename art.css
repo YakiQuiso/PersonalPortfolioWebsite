@@ -7,7 +7,7 @@ nav {
 }
 
 h1 {
-  background: -webkit-linear-gradient(hsl(308, 42%, 64%), hsl(283, 36%, 57%));
+  background: -webkit-linear-gradient(hsl(310, 45%, 74%), hsl(283, 44%, 66%));
   background-clip: content-box;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -16,9 +16,31 @@ h1 {
 body {
   font-family: techFont;
   background-image: linear-gradient(hsl(304, 69%, 14%), hsl(324, 100%, 3%));
-  height: 100vh;
 }
 
 .separator {
-  border: 0.1rem solid white;
+  border: 0.1rem solid hsl(291, 43%, 64%);
+}
+
+.block {
+  border: 0.5rem solid hsl(291, 43%, 64%);
+  background-color: hsl(305, 55%, 8%);
+}
+
+.illustration,
+.animation {
+  width: 160rem;
+  height: 90rem;
+}
+
+.portfolio-name {
+  background: -webkit-linear-gradient(hsl(310, 45%, 74%), hsl(283, 44%, 66%));
+  background-clip: content-box;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: flex;
+  align-items: center;
+  line-height: normal;
+  justify-content: center;
+  height: 30rem;
 }
