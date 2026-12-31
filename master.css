@@ -125,7 +125,7 @@ footer {
 
 @media only screen and (min-width: 200px) {
   html {
-    font-size: 1.3px;
+    font-size: 1.2px;
   }
   .navbar-brand {
     display: none;
@@ -135,13 +135,13 @@ footer {
 
 @media only screen and (min-width: 768px) {
   html {
-    font-size: 2px;
+    font-size: 1.8px;
   }
 }
 
 @media only screen and (min-width: 992px) {
   html {
-    font-size: 2.4px;
+    font-size: 2.2px;
   }
   .navbar-brand {
     display: initial;
@@ -151,12 +151,12 @@ footer {
 
 @media only screen and (min-width: 1200px) {
   html {
-    font-size: 2.8px;
+    font-size: 2.6px;
   }
 }
 
 @media only screen and (min-width: 1920px) {
   html {
-    font-size: 3.6px;
+    font-size: 3.4px;
   }
 }
