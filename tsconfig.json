@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "outDir": "./personal-website",
+    "allowJs": true,
+    "checkJs": true,
+    "target": "es2022"
+  },
+  "include": ["./**/*"],
+  "exclude": ["./personal-website", "./node_modules"]
+}
