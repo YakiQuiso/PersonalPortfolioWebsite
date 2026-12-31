@@ -20,14 +20,14 @@ body {
 .portfolio-link {
   background-color: hsl(225, 51%, 35%);
   border: 0.2rem solid hsl(207, 45%, 67%);
-  width: 55rem;
-  height: 55rem;
+  width: 50rem;
+  height: 50rem;
   margin: 2rem;
 }
 
 .portfolio-img {
-  width: 50rem;
-  height: 50rem;
+  width: 40rem;
+  height: 40rem;
 }
 
 .portfolio-link:hover {
