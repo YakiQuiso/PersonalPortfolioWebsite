@@ -95,7 +95,6 @@ body {
 .portfolio-img {
   width: 40rem;
   height: 40rem;
-  clip-path: circle();
 }
 
 .certification-img {
